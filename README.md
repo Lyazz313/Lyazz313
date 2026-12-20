@@ -60,14 +60,6 @@ Official Account KMV
 
 </div>
 
-## Recent activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lyazz313&bg_color=0b0b14&color=f5f3ff&line=a78bfa&point=22d3ee&area=true&area_color=a78bfa&hide_border=true&hide_title=true&radius=8&custom_title=Recent+activity" alt="Lyazz313 activity graph" width="100%" />
-
-</div>
-
 
 <picture>
   <source
@@ -84,15 +76,6 @@ Official Account KMV
     width="100%"
   />
 </picture>
-
-
-## GitHub metrics
-
-<div align="center">
-
-<img src="https://metrics.lecoq.io/Lyazz313?template=classic&base=header%2C+activity%2C+community%2C+repositories%2C+metadata&plugin_achievements=1&plugin_habits=1&plugin_lines=1" alt="Lyazz313 metrics" />
-
-</div>
 
 <div align="center">
 
