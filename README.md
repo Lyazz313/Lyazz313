@@ -28,7 +28,7 @@
 
 Official Account KMV
 
-💼 **Working as:** Software Engineer @ Vocational School 8 Batam
+💼 **Going to School at:** Vocational School 8 Batam
 
 ## Tech stack
 
@@ -60,6 +60,28 @@ Official Account KMV
 
 </div>
 
+## Let’s connect
+
+<div align="center">
+
+<a href="mailto:alyadzirucomp@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-a78bfa?style=flat&logo=gmail&logoColor=white" alt="Email Contact" /></a>
+<a href="https://www.linkedin.com/in/stiven-lie-41519b453/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn Connect" /></a>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/Lyazz313?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20MY%20PROJECTS-4de1ff?style=for-the-badge&logo=github&logoColor=white" alt="View all my projects" /></a>
+
+</div>
+
+## Contribution calendar
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/05761b/Lyazz313" alt="GitHub contribution calendar" />
+
+</div>
 
 <picture>
   <source
@@ -79,6 +101,7 @@ Official Account KMV
 
 <div align="center">
 
-<sub>Thanks for visiting my profile.</sub>
+<sub>Thanks for visiting my profile. · Last updated 2026-12-21</sub>
 
 </div>
+
